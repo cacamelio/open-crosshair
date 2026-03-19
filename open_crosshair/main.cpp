@@ -207,7 +207,7 @@ void RenderMenu()
     ImGui::BeginChild("#Text", ImVec2(0, 20), false, ImGuiWindowFlags_AlwaysAutoResize | ImGuiWindowFlags_NoScrollbar | ImGuiWindowFlags_NoMove);
     {
         ImGui::SetCursorPos(ImVec2{ 2, 2 });
-        ImGui::Text("github link when release or sum idk yet");
+        ImGui::Text("https://github.com/cacamelio/open-crosshair");
     }
     ImGui::EndChild();
 
